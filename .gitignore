@@ -1,5 +1,4 @@
 node_modules
-.env
 dist
 logs/
 postgres/
@@ -9,3 +8,4 @@ coverage/
 skills-lock.json
 CLAUDE.md
 plan.md
+config.bat
